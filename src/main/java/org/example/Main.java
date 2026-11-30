@@ -20,6 +20,6 @@ while (left < right) {
         left++;
        right--;}}
 String result = new String(chars);
-        System.out.println(result);
+        System.out.println(result);//
 
-}
+}}
