@@ -22,4 +22,4 @@ while (left < right) {
 String result = new String(chars);
         System.out.println(result);
 
-}}
+}
