@@ -1,10 +1,12 @@
 package org.example;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
-        String a =" J@va the be$t!123";
+        Scanner scanner = new Scanner(System.in);
+        String a = scanner.nextLine();
+
 String result = TextReversal.reverse(a);
         System.out.println(result);//
 
