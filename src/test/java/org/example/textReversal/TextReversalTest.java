@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
 public class TextReversalTest {
-    private TextReversal reverse = new TextReversal();
+
 @Test
     public void main_shouldReversString_ifContaisStingandNumbersandSpecialSymbol(){
         String result = TextReversal.reverse("J@va the be$t!123");
